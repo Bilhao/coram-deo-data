@@ -1,0 +1,9 @@
+{
+  "repository": "Bilhao/coram-deo-data",
+  "updated_at": "2026-12-29T13:57:25.033370+00:00",
+  "modules": {
+    "liturgia": "liturgia/manifest.json",
+    "biblias": "biblias/manifest.json",
+    "santos": "santos/manifest.json"
+  }
+}

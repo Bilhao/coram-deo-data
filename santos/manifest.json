@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "db_version": 13,
+  "updated_at": "2026-12-29T13:57:25.033370+00:00",
+  "database": {
+    "file": "santos/santos.db.gz",
+    "size_bytes": 724451,
+    "sha256": "0c27c09e5e9aa75483d68d7a69669121d36cf2029f27fc0bfefb1e991c8fa82d"
+  },
+  "images": {
+    "base_path": "santos/images",
+    "pattern": "santo_{MM}_{DD}.webp",
+    "count": 366
+  }
+}

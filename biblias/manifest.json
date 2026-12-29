@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-29T13:57:25.033370+00:00",
+  "versions": [
+    {
+      "id": "matos_soares",
+      "name": "Pe. Manuel de Matos Soares",
+      "language": "pt",
+      "file": "biblias/biblia_matos_soares.db.gz",
+      "size_bytes": 2333415,
+      "sha256": "dd634044feaa1ac1fcd18ead33515b8d59d5c1e566e73a2a9ac7dc2608a40b67"
+    },
+    {
+      "id": "vulgata",
+      "name": "Vulgata Clementina",
+      "language": "la",
+      "file": "biblias/biblia_vulgata.db.gz",
+      "size_bytes": 2186295,
+      "sha256": "5d6afdef3c04665d9be377ea0ddcb5fcdc6f09362adf3bd148e397dda5936f65"
+    },
+    {
+      "id": "douay_rheims",
+      "name": "Douay-Rheims Bible",
+      "language": "en",
+      "file": "biblias/biblia_douay_rheims.db.gz",
+      "size_bytes": 2152436,
+      "sha256": "7d365eff1b1e0ca83255445365e1732b244346d5eb5aefc9e518e698188653a8"
+    },
+    {
+      "id": "torres_amat",
+      "name": "Biblia Torres Amat / Platense",
+      "language": "es",
+      "file": "biblias/biblia_torres_amat.db.gz",
+      "size_bytes": 2336774,
+      "sha256": "c0b9df36106518a18439b1099935e5ab5b6266dabf1519496681a0efc036811f"
+    }
+  ]
+}

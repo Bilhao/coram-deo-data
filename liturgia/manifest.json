@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-29T13:57:25.033370+00:00",
+  "regions": {
+    "BR": {
+      "perpetual": {
+        "file": "liturgia/lecionario_br.db.gz",
+        "keys": 705,
+        "civil_days": 730,
+        "cycles": [
+          "A",
+          "B",
+          "C",
+          "I",
+          "II"
+        ],
+        "size_bytes": 1880213,
+        "sha256": "1810d41f3ef8d3f18154f5ea34925a25d33bef9bd9182b48b4515abf29b442d2"
+      },
+      "years": {
+        "2026": {
+          "file": "liturgia/liturgia_br_2026.db.gz",
+          "days": 365,
+          "size_bytes": 508754,
+          "sha256": "ea1182cd8b53bc0cfb02cf9fcf9f81fc03c08301e16467d97398e9e0bf094766"
+        },
+        "2027": {
+          "file": "liturgia/liturgia_br_2027.db.gz",
+          "days": 365,
+          "size_bytes": 509211,
+          "sha256": "535d4cca9ccc2d1a920c6c3d7adfe43ac078f7babae9edc10175f4afb8ab58cb"
+        }
+      }
+    },
+    "PT": {
+      "perpetual": {
+        "file": "liturgia/lecionario_pt.db.gz",
+        "keys": 670,
+        "civil_days": 559,
+        "cycles": [
+          "A",
+          "B",
+          "C",
+          "I",
+          "II"
+        ],
+        "size_bytes": 1522590,
+        "sha256": "d3e954635fda91df948651c4e3d8db46343ff209e5c200f6ee12db22c0b34776"
+      },
+      "years": {
+        "2026": {
+          "file": "liturgia/liturgia_pt_2026.db.gz",
+          "days": 255,
+          "size_bytes": 332560,
+          "sha256": "317290055f503e347f167ef405703d65551158784f0cf582ddbef4521967f771"
+        },
+        "2027": {
+          "file": "liturgia/liturgia_pt_2027.db.gz",
+          "days": 304,
+          "size_bytes": 398323,
+          "sha256": "c6cbb80253ec88a047e2a78c36d9bb91f68ca57e5623d651c6529f6f07453355"
+        }
+      }
+    }
+  }
+}
